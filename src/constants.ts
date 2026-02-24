@@ -1,0 +1,58 @@
+import { Product } from './types';
+
+export const PRODUCTS: Product[] = [
+  {
+    id: '1',
+    name: 'Aura Speaker',
+    price: 299,
+    description: 'Immersive 360-degree sound with a minimalist aesthetic.',
+    category: 'Audio',
+    color: '#6366f1',
+    shape: 'cylinder',
+  },
+  {
+    id: '2',
+    name: 'Zenith Watch',
+    price: 450,
+    description: 'Timeless design meets modern precision engineering.',
+    category: 'Accessories',
+    color: '#ec4899',
+    shape: 'torus',
+  },
+  {
+    id: '3',
+    name: 'Nova Lamp',
+    price: 120,
+    description: 'Soft, ambient lighting for your creative workspace.',
+    category: 'Home',
+    color: '#f59e0b',
+    shape: 'sphere',
+  },
+  {
+    id: '4',
+    name: 'Vortex Controller',
+    price: 89,
+    description: 'Ergonomic design for the ultimate gaming experience.',
+    category: 'Gaming',
+    color: '#10b981',
+    shape: 'box',
+  },
+  {
+    id: '5',
+    name: 'Prism Hub',
+    price: 199,
+    description: 'Connect all your devices with high-speed elegance.',
+    category: 'Tech',
+    color: '#8b5cf6',
+    shape: 'box',
+  },
+  {
+    id: '6',
+    name: 'Orbit Earbuds',
+    price: 159,
+    description: 'Crystal clear audio in a compact, stylish form.',
+    category: 'Audio',
+    color: '#ef4444',
+    shape: 'sphere',
+  },
+];
